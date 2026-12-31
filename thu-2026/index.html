@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Bức thư năm 2026</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Patrick+Hand&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- Hình vẽ dùng lại nhiều lần -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="tim" viewBox="0 0 32 30">
+      <path d="M16 28C6 21 2 15.5 2 9.8 2 5.5 5.3 2 9.4 2c2.8 0 5.2 1.600 6.600 4 1.400-2.400 3.800-4 6.600-4C26.700 2 30 5.500 30 9.800 30 15.500 26 21 16 28z"/>
+    </symbol>
+    <symbol id="hoa" viewBox="0 0 40 40">
+      <g class="canh">
+        <circle cx="20" cy="9" r="8"/><circle cx="30.500" cy="16.600" r="8"/><circle cx="26.500" cy="29" r="8"/>
+        <circle cx="13.500" cy="29" r="8"/><circle cx="9.500" cy="16.600" r="8"/>
+      </g>
+      <circle class="nhuy" cx="20" cy="20" r="6.500"/>
+    </symbol>
+  </svg>
+
+  <div id="trang-tri" aria-hidden="true"></div>
+
+  <!-- 1. Thư đóng -->
+  <section id="man-bia" class="man hien">
+    <h1>Bức thư năm <span data-nam></span></h1>
+    <button id="phong-bi" aria-label="Mở bức thư">
+      <span class="pb-sau"></span>
+      <span class="pb-ruot"><svg><use href="#tim"/></svg></span>
+      <span class="pb-truoc"></span>
+      <span class="pb-nap"></span>
+      <span class="pb-dau"><svg><use href="#tim"/></svg></span>
+    </button>
+    <p class="nhan">Gửi: <b data-nhan></b><br>Từ: <b data-gui></b></p>
+    <p class="goi-y">Chạm vào bức thư để mở</p>
+  </section>
+
+  <!-- 2. Kỷ niệm -->
+  <section id="man-ky-niem" class="man">
+    <h2>Những ngày mình có nhau</h2>
+    <div id="san-anh" aria-live="polite"></div>
+    <nav class="dieu-huong">
+      <button id="nut-truoc" class="nut">← Trước</button>
+      <div id="cham"></div>
+      <button id="nut-sau" class="nut">Tiếp →</button>
+    </nav>
+  </section>
+
+  <!-- 3. Bức thư chữ -->
+  <section id="man-thu" class="man">
+    <article class="to-giay">
+      <span class="bang-dinh"></span>
+      <svg class="hoa-goc trai"><use href="#hoa"/></svg>
+      <svg class="hoa-goc phai"><use href="#hoa"/></svg>
+      <div id="noi-dung-thu"></div>
+    </article>
+    <div class="hang-nut">
+      <button id="nut-xem-anh" class="nut">← Xem lại ảnh</button>
+      <button id="nut-gap" class="nut">Gấp thư lại</button>
+    </div>
+  </section>
+
+  <script src="js/noi-dung.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>
