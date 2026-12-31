@@ -18,7 +18,7 @@ const NOI_DUNG = {
     },
     {
       ngay: "13 . 09 . 2026",
-      tieuDe: "Lần đầu dookkiiiiiiiii",
+      tieuDe: "Lần đầu tụi mình dookkiiiiiiiii",
       anh: "images/ky-niem-2.jpg",
       moTa: "hjhj, lần đầu tui với ni đi ăn dookki nè, no quá trời luôn, tuy hôm đó trời mưa làm và ni đi lạc nhiều nhưng tui và ni vẫn rất vui bên nhau, hjhj"
     },
@@ -26,7 +26,7 @@ const NOI_DUNG = {
       ngay: "25 . 12 . 2026",
       tieuDe: "Ni mình cũng phải có giáng sinh bằng bạn bằng bè nhé",
       anh: "images/ky-niem-3.jpg",
-      moTa: "Ni nghĩ noel là 1 ngày bình thường sao?, tui cũng nghĩ vậy đấy nhưng mà nhìn xung quanh mọi người ai cũng có quà giáng sinh từ ny thì tại sao ni của tui lại không thể được nhỉ? Tui iu ni lắm"
+      moTa: "Ni nghĩ noel là 1 ngày bình thường sao? Tui cũng nghĩ vậy đấy nhưng mà nhìn xung quanh mọi người ai cũng có quà giáng sinh từ ny thì tại sao ni của tui lại không thể được nhỉ? Tui iu ni lắm"
     }
   ],
 
